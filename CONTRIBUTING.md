@@ -1,6 +1,6 @@
-# Contributing to GoCache
+# Contributing to distributed-cache
 
-Thanks for helping improve GoCache. The project is intentionally design-led, so proposals should connect implementation changes to the requirements and architecture documents.
+Thanks for helping improve distributed-cache. The project is intentionally design-led, so proposals should connect implementation changes to the requirements and architecture documents.
 
 ## Before opening a pull request
 

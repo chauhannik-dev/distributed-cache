@@ -1,4 +1,4 @@
-# GoCache
+# distributed-cache
 
 > A learning-focused distributed, fault-tolerant, in-memory key-value cache written in Go.
 
@@ -6,7 +6,7 @@
 [![Language: Go](https://img.shields.io/badge/language-Go-00ADD8?logo=go&logoColor=white)](https://go.dev/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-GoCache is a portfolio project for exploring the engineering trade-offs behind distributed storage systems: consistent hashing, replication, membership, failure detection, eviction, and peer-to-peer transport.
+distributed-cache is a portfolio project for exploring the engineering trade-offs behind distributed storage systems: consistent hashing, replication, membership, failure detection, eviction, and peer-to-peer transport.
 
 The repository is currently in the design phase. The specifications and design decisions are intentionally written before implementation so that the system can be built incrementally and evaluated against explicit requirements.
 
@@ -44,4 +44,4 @@ Contributions, design feedback, and thoughtful discussion are welcome. Please re
 
 ## License
 
-GoCache is released under the [MIT License](LICENSE).
+distributed-cache is released under the [MIT License](LICENSE).

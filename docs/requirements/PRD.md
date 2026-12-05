@@ -2,11 +2,11 @@
 
 ## 1. Product summary
 
-GoCache is a horizontally scalable cache for frequently read, recomputable data. Clients interact with a cluster through a stable HTTP API. Keys are routed to owners using consistent hashing; replicated copies improve availability when a node fails. The system is intentionally not a database: data is disposable, durability is out of scope, and misses are expected.
+distributed-cache is a horizontally scalable cache for frequently read, recomputable data. Clients interact with a cluster through a stable HTTP API. Keys are routed to owners using consistent hashing; replicated copies improve availability when a node fails. The system is intentionally not a database: data is disposable, durability is out of scope, and misses are expected.
 
 ## 2. Problem
 
-Application teams need low-latency shared caching without hiding the core distributed-systems mechanisms behind an external cache product. GoCache provides a small, inspectable implementation for learning and experimentation, with measurable behavior under concurrency, scaling, and failure.
+Application teams need low-latency shared caching without hiding the core distributed-systems mechanisms behind an external cache product. distributed-cache provides a small, inspectable implementation for learning and experimentation, with measurable behavior under concurrency, scaling, and failure.
 
 ## 3. Users and use cases
 
