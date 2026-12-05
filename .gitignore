@@ -1,0 +1,28 @@
+# Build output
+/bin/
+/dist/
+*.out
+*.test
+
+# Go tooling
+go.work
+vendor/
+
+# Coverage and profiling
+coverage.out
+*.prof
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+*.swp
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+tmp/
+*.log
